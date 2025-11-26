@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+header{
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin:auto;
+     width: 80%;
+     padding: 20px 0;
+}
+
+ .logo{
+    width: 40px;
+    transition: 2s;
+}
+
+ ul li{
+    display: inline-block;
+    list-style: none;
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    text-transform: uppercase;
+}
+
+ul li a:hover{
+    color:cadetblue;
+    
+}
+
+.logo:hover{
+    transform: scale(1.5);
+    border-radius:30px ;
+    background-color:cadetblue;
+}
+
+.contant{
+    border-radius: 20px;
+    background-color: aliceblue;
+    box-shadow: 20px 20px rgba(255, 255, 255, 0.219);
+    width: 80%;
+    height: 700px;
+    color: #000;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+
+
+.contant p{
+    width: 60%;
+    margin: auto;
+    font-size: 20px;
+    color:darkslategray;
+}
+
+.contant h1{
+    margin-left: 300px;
+    padding: 20px;
+    text-transform: uppercase;
+    color: dimgray;
+}
+
+
+@media (min-width: 400px) and (max-width: 700px){
+header{
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+.contant{
+    border-radius: 10px;
+    box-shadow: 10px 10px rgba(255, 255, 255, 0.219);
+    width: 80%;
+    height: 900px;
+    margin-bottom: 30px;
+}
+
+.contant h1{
+    margin: auto;
+    margin-left: 30px;
+    padding: 10px;
+}
+
+.contant p{
+    width: 70%;
+    margin: auto;
+    font-size: 15px;
+   overflow: auto;
+}
+}

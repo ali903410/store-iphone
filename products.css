@@ -1,0 +1,121 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: black;
+}
+
+header{
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin:auto;
+     width: 80%;
+     padding: 20px 0;
+}
+
+
+ .logo{
+    width: 40px;
+    transition: 2s;
+}
+
+ ul li{
+    display: inline-block;
+    list-style: none;
+}
+
+ul li a{
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    text-transform: uppercase;
+}
+
+ul li a:hover{
+    color:cadetblue;
+    
+}
+
+.logo:hover{
+    transform: scale(1.5);
+    border-radius:30px ;
+    background-color:cadetblue;
+}
+
+
+
+
+.contant{
+    background-color:black;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+   
+}
+
+.head{
+    display: flex;
+     justify-content: space-between;
+     align-items: center;
+     margin:auto;
+     width: 80%;
+     padding: 20px 0;
+}
+
+
+.i{
+    background-color:beige;
+    height: 300px; 
+    width: 200px;
+    margin-top: 10px;
+    margin-left: 150px;
+    border-top-right-radius: 20px;
+    padding: 5px;
+    
+}
+
+.i:hover{
+    transform: skewy(10deg);
+    background-image: linear-gradient(black, white);
+}
+
+.image{
+    margin: auto;
+    height: 150px;
+    width: 150px;
+}
+
+.i h1, p{
+    font-size: 20px;
+    margin: 3px;
+}
+
+.i h1{
+    color: blueviolet;
+    background-color: black;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+@media (min-width: 400px) and (max-width: 700px){
+header{
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+
+  .contant{
+    grid-template-columns: repeat(1, 1fr);
+    
+}
+
+.i{
+    
+    padding: 40px;
+    margin: auto;
+    
+}
+
+}
